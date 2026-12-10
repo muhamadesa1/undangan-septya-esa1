@@ -7,9 +7,15 @@
 
   <!-- Open Graph / Preview WhatsApp (Foto Nomor 4) -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="The Wedding of Septya &amp; Esa" />
+  <meta property="og:url" content="https://undangan-septya-esa1.vercel.app/" />
   <meta property="og:title" content="The Wedding of Septya &amp; Esa" />
   <meta property="og:description" content="Minggu, 27 Desember 2026 • Kp. Cibarengkok, Desa Sumur Batu, Kec. Babakan Madang, Kab. Bogor" />
-  <meta property="og:image" content="foto4.jpeg" />
+  <meta property="og:image" content="https://undangan-septya-esa1.vercel.app/foto4.jpeg" />
+  <meta property="og:image:secure_url" content="https://undangan-septya-esa1.vercel.app/foto4.jpeg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://undangan-septya-esa1.vercel.app/foto4.jpeg" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1132,21 +1138,6 @@
   </audio>
 
   <script>
-    // Sinkronkan og:image ke URL absolut + cek eksistensi foto4.jpeg / foto4.jpg
-    (function syncOgImage() {
-      const ogImg = document.querySelector('meta[property="og:image"]');
-      if (!ogImg) return;
-      const base = window.location.origin + window.location.pathname.replace(/[^/]*$/, "");
-      const candidateJpeg = new Image();
-      candidateJpeg.onload = () => {
-        ogImg.setAttribute("content", base + "foto4.jpeg");
-      };
-      candidateJpeg.onerror = () => {
-        ogImg.setAttribute("content", base + "foto4.jpg");
-      };
-      candidateJpeg.src = "foto4.jpeg";
-    })();
-
     const params = new URLSearchParams(window.location.search);
     const guestParam = params.get("to");
     const guestEl = document.getElementById("guest-name");
